@@ -1,0 +1,196 @@
+{
+  "Java Full Program Template": {
+    "prefix": "jfull",
+    "body": [
+      "import java.util.*;",
+      "",
+      "public class ${1:Main} {",
+      "",
+      "    public static void main(String[] args) {",
+      "        Scanner input = new Scanner(System.in);",
+      "        $0",
+      "        input.close();",
+      "    }",
+      "",
+      "}"
+    ],
+    "description": "Template lengkap Java dengan Scanner"
+  },
+
+  "Public Class": {
+    "prefix": "pclass",
+    "body": [
+      "public class ${1:ClassName} {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "Main Method": {
+    "prefix": "mainm",
+    "body": [
+      "public static void main(String[] args) {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "Scanner Input": {
+    "prefix": "scan",
+    "body": [
+      "Scanner input = new Scanner(System.in);"
+    ]
+  },
+
+  "Input Integer": {
+    "prefix": "intin",
+    "body": [
+      "int ${1:number} = input.nextInt();"
+    ]
+  },
+
+  "Input String": {
+    "prefix": "strin",
+    "body": [
+      "String ${1:text} = input.nextLine();"
+    ]
+  },
+
+  "System.out.println": {
+    "prefix": "sout",
+    "body": [
+      "System.out.println(${1});"
+    ]
+  },
+
+  "If Else": {
+    "prefix": "ifelse",
+    "body": [
+      "if (${1:condition}) {",
+      "    $2",
+      "} else {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "Switch Case": {
+    "prefix": "switchm",
+    "body": [
+      "switch (${1:variable}) {",
+      "    case ${2:value}:",
+      "        $3",
+      "        break;",
+      "    default:",
+      "        $0",
+      "}"
+    ]
+  },
+
+  "For Loop": {
+    "prefix": "fori",
+    "body": [
+      "for (int ${1:i} = 0; ${1:i} < ${2:n}; ${1:i}++) {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "While Loop": {
+    "prefix": "whilem",
+    "body": [
+      "while (${1:condition}) {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "Do While": {
+    "prefix": "dowhile",
+    "body": [
+      "do {",
+      "    $0",
+      "} while (${1:condition});"
+    ]
+  },
+
+  "Method Void": {
+    "prefix": "mvoid",
+    "body": [
+      "public static void ${1:methodName}(${2}) {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "Method Return": {
+    "prefix": "mret",
+    "body": [
+      "public static ${1:int} ${2:methodName}(${3}) {",
+      "    $0",
+      "    return ${4:0};",
+      "}"
+    ]
+  },
+
+  "Constructor": {
+    "prefix": "cons",
+    "body": [
+      "public ${1:ClassName}(${2}) {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "Getter": {
+    "prefix": "getter",
+    "body": [
+      "public ${1:String} get${2:Name}() {",
+      "    return ${3:variable};",
+      "}"
+    ]
+  },
+
+  "Setter": {
+    "prefix": "setter",
+    "body": [
+      "public void set${1:Name}(${2:String} ${3:variable}) {",
+      "    this.${3:variable} = ${3:variable};",
+      "}"
+    ]
+  },
+
+  "Array Declaration": {
+    "prefix": "arr",
+    "body": [
+      "${1:int}[] ${2:arrayName} = new ${1:int}[${3:size}];"
+    ]
+  },
+
+  "ArrayList": {
+    "prefix": "alist",
+    "body": [
+      "ArrayList<${1:String}> ${2:listName} = new ArrayList<>();"
+    ]
+  },
+
+  "Try Catch": {
+    "prefix": "trym",
+    "body": [
+      "try {",
+      "    $0",
+      "} catch (${1:Exception} e) {",
+      "    e.printStackTrace();",
+      "}"
+    ]
+  },
+
+  "Comment Block": {
+    "prefix": "cblock",
+    "body": [
+      "/**",
+      " * ${1:Description}",
+      " */"
+    ]
+  }
+}
